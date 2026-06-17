@@ -1,0 +1,28 @@
+{
+  "name": "world-cup-atlas",
+  "version": "1.0.0",
+  "description": "Printable multilingual FIFA World Cup maps with draggable label editing.",
+  "main": "index.js",
+  "scripts": {
+    "build": "node scripts/build-map.mjs",
+    "build:territories": "node scripts/build-territory-names.mjs",
+    "build:2026": "node scripts/build-map.mjs --year 2026 --languages zh,en",
+    "build:2022-es-en": "node scripts/build-map.mjs --year 2022 --languages es,en",
+    "fetch:fifa": "node scripts/fetch-fifa-teams.mjs --year 2026",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "canvas": "^3.2.3",
+    "d3-geo": "^3.1.1",
+    "d3-geo-projection": "^4.0.0",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  },
+  "devDependencies": {
+    "cldr-localenames-full": "^48.2.0",
+    "world-countries": "^5.1.0"
+  }
+}
