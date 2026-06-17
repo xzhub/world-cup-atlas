@@ -24,7 +24,7 @@
           .label-zh { font-family: "Poster CJK", "Noto Sans SC", Arial, sans-serif; font-size: 31px; font-weight: 850; fill: #182721; letter-spacing: 0; }
           .label-en { font-family: Inter, Avenir, Arial, sans-serif; font-size: 31px; font-weight: 800; fill: #536159; letter-spacing: 0; }
           .legend-text { font-family: "Poster CJK", "Noto Sans SC", Arial, sans-serif; fill: #516159; letter-spacing: 0; }
-          .legend-text { font-size: 22px; font-weight: 700; }
+          .legend-text { font-size: 31px; font-weight: 850; }
         </style>
       </defs>
     
@@ -884,31 +884,31 @@
         
           <g transform="translate(105,2270)">
             <circle cx="0" cy="0" r="15" fill="#f0b33f"/>
-            <text x="28" y="9" class="legend-text">东道主 HOST</text>
+            <text x="32" y="11" class="legend-text">东道主 HOST</text>
           </g>
-          <g transform="translate(550,2270)">
+          <g transform="translate(520,2270)">
             <circle cx="0" cy="0" r="15" fill="#1c9a9c"/>
-            <text x="28" y="9" class="legend-text">亚洲区 AFC</text>
+            <text x="32" y="11" class="legend-text">亚洲区 AFC</text>
           </g>
-          <g transform="translate(995,2270)">
+          <g transform="translate(900,2270)">
             <circle cx="0" cy="0" r="15" fill="#4a69c8"/>
-            <text x="28" y="9" class="legend-text">欧洲区 UEFA</text>
+            <text x="32" y="11" class="legend-text">欧洲区 UEFA</text>
           </g>
-          <g transform="translate(1440,2270)">
+          <g transform="translate(1285,2270)">
             <circle cx="0" cy="0" r="15" fill="#d65b45"/>
-            <text x="28" y="9" class="legend-text">南美洲区 CONMEBOL</text>
+            <text x="32" y="11" class="legend-text">南美洲区 CONMEBOL</text>
           </g>
-          <g transform="translate(1885,2270)">
+          <g transform="translate(1755,2270)">
             <circle cx="0" cy="0" r="15" fill="#41a85f"/>
-            <text x="28" y="9" class="legend-text">非洲区 CAF</text>
+            <text x="32" y="11" class="legend-text">非洲区 CAF</text>
           </g>
-          <g transform="translate(2330,2270)">
+          <g transform="translate(2105,2270)">
             <circle cx="0" cy="0" r="15" fill="#8d5bc2"/>
-            <text x="28" y="9" class="legend-text">中北美及加勒比海区 CONCACAF</text>
+            <text x="32" y="11" class="legend-text">中北美及加勒比海区 CONCACAF</text>
           </g>
-          <g transform="translate(2775,2270)">
+          <g transform="translate(2865,2270)">
             <circle cx="0" cy="0" r="15" fill="#2b87c8"/>
-            <text x="28" y="9" class="legend-text">大洋洲区 OFC</text>
+            <text x="32" y="11" class="legend-text">大洋洲区 OFC</text>
           </g>
       </g>
     </svg>

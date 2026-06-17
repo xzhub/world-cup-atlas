@@ -908,11 +908,12 @@ const letterLabels = [
 ].join("\n");
 const letterLegend = Object.entries(confeds)
   .map(([key, info], index) => {
-    const x = 105 + index * 445;
+    const legendX = [105, 520, 900, 1285, 1755, 2105, 2865];
+    const x = legendX[index] ?? 105 + index * 445;
     return `
       <g transform="translate(${x},2270)">
         <circle cx="0" cy="0" r="15" fill="${info.color}" />
-        <text x="28" y="9" class="legend-text">${esc(confedName(key))} ${esc(key)}</text>
+        <text x="32" y="11" class="legend-text">${esc(confedName(key))} ${esc(key)}</text>
       </g>`;
   })
   .join("");
@@ -944,7 +945,7 @@ const letterSvg = `<?xml version="1.0" encoding="UTF-8"?>
       .label-line { font-family: Inter, Avenir, Arial, sans-serif; font-size: 31px; font-weight: 800; fill: #536159; letter-spacing: 0; }
       .label-zh { font-family: "Poster CJK", "Noto Sans SC", Arial, sans-serif; font-size: 31px; font-weight: 850; fill: #182721; letter-spacing: 0; }
       .legend-text, .footer { font-family: "Poster CJK", "Noto Sans SC", Arial, sans-serif; fill: #516159; letter-spacing: 0; }
-      .legend-text { font-size: 22px; font-weight: 700; }
+      .legend-text { font-size: 31px; font-weight: 850; }
       .footer { font-size: 19px; }
     </style>
   </defs>
